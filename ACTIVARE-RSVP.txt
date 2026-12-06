@@ -1,0 +1,3 @@
+RSVP: necesită un endpoint HTTPS care acceptă POST FormData și returnează JSON {"ok":true} cu CORS. Google Sheets nu este conectat. Nu publicați formularul ca funcțional înainte de testarea colectării.
+Muzică: adăugați muzica.mp3 cu drept de publicare.
+Previzualizare: preview.jpg folosește imaginea plicului existent; verificați monograma și cache-ul WhatsApp.
